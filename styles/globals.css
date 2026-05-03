@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a0e19;
+  color: #e8eafb;
+  font-family: "Inter", sans-serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(129, 236, 255, 0.1) 0%, rgba(233, 102, 255, 0.05) 100%);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(113, 117, 131, 0.15);
+}
+
+.neon-text-gradient {
+  background: linear-gradient(to right, #81ecff, #e966ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.neon-glow-primary {
+  box-shadow: 0 0 20px rgba(129, 236, 255, 0.2);
+}
+
+.isometric-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.bg-wave {
+  background-image: url("data:image/svg+xml,%3Csvg width='1000' height='1000' viewBox='0 0 1000 1000' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 500 Q 250 200 500 500 T 1000 500' stroke='rgba(129, 236, 255, 0.1)' fill='none' stroke-width='2'/%3E%3C/svg%3E");
+  background-size: cover;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px) rotateX(10deg) rotateY(-10deg);
+  }
+
+  50% {
+    transform: translateY(-20px) rotateX(10deg) rotateY(-10deg);
+  }
+}

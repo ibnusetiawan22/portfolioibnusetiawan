@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Muhammad Ibnu Setiawan | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#ffa8a3",
+                        "primary-container": "#00e3fd",
+                        "inverse-primary": "#006976",
+                        "secondary": "#e966ff",
+                        "inverse-on-surface": "#515562",
+                        "surface-container-low": "#0f131f",
+                        "surface-dim": "#0a0e19",
+                        "error-dim": "#d7383b",
+                        "outline": "#717583",
+                        "surface-tint": "#81ecff",
+                        "primary": "#81ecff",
+                        "primary-dim": "#00d4ec",
+                        "on-secondary-fixed-variant": "#8b00a3",
+                        "on-secondary-fixed": "#5d006e",
+                        "inverse-surface": "#faf8ff",
+                        "tertiary-container": "#7c4dff",
+                        "on-tertiary-fixed-variant": "#4000ad",
+                        "on-tertiary-fixed": "#1c0055",
+                        "surface-container-high": "#1a1f2e",
+                        "on-secondary-container": "#fff5fa",
+                        "secondary-dim": "#c500e6",
+                        "on-background": "#e8eafb",
+                        "primary-fixed": "#00e3fd",
+                        "on-error": "#490006",
+                        "surface-bright": "#262c3d",
+                        "surface-container-highest": "#202535",
+                        "tertiary-dim": "#7e51ff",
+                        "secondary-container": "#a100bd",
+                        "on-secondary": "#3c0048",
+                        "on-primary-fixed": "#003840",
+                        "error": "#ff716c",
+                        "tertiary-fixed-dim": "#ab93ff",
+                        "on-primary": "#005762",
+                        "outline-variant": "#444855",
+                        "primary-fixed-dim": "#00d4ec",
+                        "on-primary-container": "#004d57",
+                        "secondary-fixed-dim": "#f7a8ff",
+                        "tertiary-fixed": "#b8a3ff",
+                        "on-tertiary": "#25006b",
+                        "surface-container": "#141927",
+                        "on-tertiary-container": "#ffffff",
+                        "secondary-fixed": "#fbbdff",
+                        "surface-container-lowest": "#000000",
+                        "tertiary": "#a68cff",
+                        "background": "#0a0e19",
+                        "surface-variant": "#202535",
+                        "on-primary-fixed-variant": "#005762",
+                        "surface": "#0a0e19",
+                        "on-surface-variant": "#a7aaba",
+                        "error-container": "#9f0519",
+                        "on-surface": "#e8eafb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #0a0e19;
+            color: #e8eafb;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass-card {
+            background: linear-gradient(135deg, rgba(129, 236, 255, 0.1) 0%, rgba(233, 102, 255, 0.05) 100%);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(113, 117, 131, 0.15);
+        }
+        .neon-text-gradient {
+            background: linear-gradient(to right, #81ecff, #e966ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .neon-glow-primary {
+            box-shadow: 0 0 20px rgba(129, 236, 255, 0.2);
+        }
+        .isometric-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotateX(10deg) rotateY(-10deg); }
+            50% { transform: translateY(-20px) rotateX(10deg) rotateY(-10deg); }
+        }
+        .bg-wave {
+            background-image: url("data:image/svg+xml,%3Csvg width='1000' height='1000' viewBox='0 0 1000 1000' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 500 Q 250 200 500 500 T 1000 500' stroke='rgba(129, 236, 255, 0.1)' fill='none' stroke-width='2'/%3E%3C/svg%3E");
+            background-size: cover;
+        }
+    </style>
+</head>
+<body class="selection:bg-primary/30">
+<!-- Header / TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface/60 backdrop-blur-xl dark:bg-slate-950/60 shadow-[0_0_20px_rgba(129,236,255,0.05)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-20">
+<a class="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent font-['Space_Grotesk'] tracking-tight" href="#">
+                KINETIC_NEBULA
+            </a>
+<nav class="hidden md:flex items-center gap-8 font-['Space_Grotesk'] tracking-tight">
+<a class="text-cyan-400 border-b-2 border-cyan-400 pb-1" href="#home">Home</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#work">Projects</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#skills">Skills</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#about">About</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#contact">Contact</a>
+</nav>
+<button class="bg-gradient-to-r from-primary to-secondary px-6 py-2.5 rounded-lg font-label font-bold text-on-surface hover:scale-105 hover:shadow-[0_0_15px_rgba(129,236,255,0.3)] transition-all scale-95 active:scale-90 duration-200">
+                Hire Me
+            </button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden px-6 lg:px-20" id="home">
+<div class="absolute inset-0 bg-wave opacity-50 pointer-events-none"></div>
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary/10 blur-[120px] rounded-full"></div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center w-full relative z-10">
+<div class="space-y-8">
+<div class="space-y-4">
+<h1 class="text-5xl md:text-7xl font-headline font-bold leading-tight">
+                        Hi, I'm <span class="text-white">Muhammad Ibnu</span><br/>
+<span class="neon-text-gradient">Setiawan</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-body max-w-xl leading-relaxed">
+                        I create modern, interactive web experiences using Laravel, React.js, and Three.js – blending seamless UI with interactive 3D visuals.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-r from-primary to-secondary px-8 py-4 rounded-xl font-label font-bold text-on-surface hover:scale-105 hover:shadow-[0_0_20px_rgba(129,236,255,0.4)] transition-all">
+                        View Projects
+                    </button>
+<button class="border border-outline-variant hover:bg-surface-container-high px-8 py-4 rounded-xl font-label font-bold text-on-surface transition-all">
+                        Download CV
+                    </button>
+</div>
+</div>
+<div class="hidden lg:flex justify-center items-center">
+<div class="relative w-full max-w-lg isometric-float">
+<img alt="3D isometric development scene" class="w-full h-auto drop-shadow-[0_35px_35px_rgba(129,236,255,0.15)]" data-alt="A futuristic 3D isometric illustration of a floating digital architectural building with glowing blue neon circuits and data nodes in deep space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFvltyj558dSt9At0skgjfBkMUaWpT4uOOJQ8MLAx-1o4RSsB0qNrP2xEuKYNTMWfAWOCh45DFh4cx6co7cLFzA0MQ5ILvbAyWfC1jvl4AD7GZxhuFnTMcvcRM3-TwV9TP34Kk9IhNA2wPjl7JkFgNuvjYikMaKW8ayPhXQoTqoIaH4RdhDCZ0FbIDAYplHi6xmlOWK8hIC9F1RukBeCnSY44WByNJGMaz1o-sEPk8pyu5X9I_OUe_z5rB-_IIZnrvfr2_ZHOTOfI"/>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 lg:px-20 relative" id="about">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 blur-[150px] rounded-full -z-10"></div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="aspect-square rounded-[2rem] overflow-hidden border-2 border-outline-variant/30 glass-card p-4">
+<img alt="Muhammad Ibnu Setiawan" class="w-full h-full object-cover rounded-[1.5rem]" data-alt="A professional portrait of a young male developer in a dark hoodie with subtle blue neon ambient lighting on one side of his face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0lBXiNd_1VssDUryWR-17j98hsi7mkKRAUzbSnn-H3cZ6BpupqFLr3ertrumWp1mIsmQLmrWAhjAxVLx1jh7PQfTNZ1AhqrdFvQySwrjTaARTGbgvT7iFGmRUSM3N3m9ZAX0UJzT4zT0wTKokze9U-IembGrw2vrtFmlYYWlMqqUTnvuAF7Pb9MqT83Jt6pAG5KDFB2ZL08XW2cs_kf5OWTEY5zMNbCC_6yS_fI065afjezaJ1aUReDYiADPWVVzI4kg0vNkEZ-g"/>
+</div>
+<div class="absolute -bottom-10 -right-10 glass-card p-8 rounded-3xl space-y-2 hidden md:block">
+<p class="text-4xl font-headline font-bold text-primary">2+</p>
+<p class="text-sm font-label font-bold uppercase tracking-widest">Years Experience</p>
+</div>
+</div>
+<div class="space-y-8">
+<div class="space-y-4">
+<h2 class="text-4xl md:text-5xl font-headline font-bold">About Me</h2>
+<p class="text-on-surface-variant font-body leading-relaxed text-lg">
+                        I am a passionate Fullstack Developer based in Indonesia, specializing in building high-performance web applications that bridge the gap between technical complexity and beautiful design. My journey began with a curiosity for how things work under the hood, which evolved into a career focused on Laravel ecosystems and modern frontend frameworks.
+                    </p>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="glass-card p-6 rounded-2xl">
+<p class="text-3xl font-headline font-bold text-secondary">10+</p>
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Completed Projects</p>
+</div>
+<div class="glass-card p-6 rounded-2xl">
+<p class="text-3xl font-headline font-bold text-secondary">5+</p>
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Global Clients</p>
+</div>
+</div>
+<div class="flex gap-4">
+<a class="w-12 h-12 glass-card rounded-xl flex items-center justify-center hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined">link</span>
+</a>
+<a class="w-12 h-12 glass-card rounded-xl flex items-center justify-center hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined">terminal</span>
+</a>
+<a class="w-12 h-12 glass-card rounded-xl flex items-center justify-center hover:bg-primary/20 transition-colors" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Work Experience Section -->
+<section class="py-24 px-6 lg:px-20 bg-surface-container-low" id="work">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16 space-y-2">
+<p class="font-label text-primary tracking-[0.2em] uppercase text-sm font-bold">WHAT I HAVE DONE SO FAR</p>
+<h2 class="text-4xl md:text-5xl font-headline font-bold">Work Experience</h2>
+</div>
+<div class="relative border-l border-outline-variant/30 ml-4 md:ml-8 space-y-12">
+<!-- Timeline Item 1 -->
+<div class="relative pl-12 group">
+<div class="absolute left-[-9px] top-0 w-4 h-4 bg-primary rounded-full neon-glow-primary ring-4 ring-background"></div>
+<div class="glass-card p-8 rounded-2xl hover:translate-x-2 transition-transform duration-300">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-4">
+<div>
+<h3 class="text-2xl font-headline font-bold text-white">Fullstack Developer</h3>
+<p class="text-primary font-label">Freelance | 2022 - Present</p>
+</div>
+<div class="bg-surface-container-highest px-4 py-1 rounded-full border border-outline-variant/30 text-sm font-label">Remote</div>
+</div>
+<ul class="space-y-3 text-on-surface-variant font-body">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">arrow_forward</span>
+                                Developed multiple enterprise-level web applications using Laravel and React.js.
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">arrow_forward</span>
+                                Integrated complex 3D visualizations using Three.js for architectural dashboarding.
+                            </li>
+</ul>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative pl-12 group">
+<div class="absolute left-[-9px] top-0 w-4 h-4 bg-secondary rounded-full ring-4 ring-background"></div>
+<div class="glass-card p-8 rounded-2xl hover:translate-x-2 transition-transform duration-300">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-4">
+<div>
+<h3 class="text-2xl font-headline font-bold text-white">Junior Web Developer</h3>
+<p class="text-secondary font-label">Tech Solutions Inc | 2021 - 2022</p>
+</div>
+<div class="bg-surface-container-highest px-4 py-1 rounded-full border border-outline-variant/30 text-sm font-label">Office</div>
+</div>
+<ul class="space-y-3 text-on-surface-variant font-body">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1">arrow_forward</span>
+                                Maintained legacy PHP applications and migrated core modules to Laravel framework.
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1">arrow_forward</span>
+                                Optimized database queries resulting in a 40% improvement in page load speeds.
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-24 px-6 lg:px-20" id="skills">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl md:text-5xl font-headline font-bold">Skills</h2>
+<p class="text-on-surface-variant font-body text-lg">Technologies I use to bring ideas to life</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+<!-- Skill Card Template -->
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="html">html</span>
+</div>
+<span class="font-label font-bold text-sm">HTML</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="css">css</span>
+</div>
+<span class="font-label font-bold text-sm">CSS</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="javascript">javascript</span>
+</div>
+<span class="font-label font-bold text-sm">JS</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="php">php</span>
+</div>
+<span class="font-label font-bold text-sm">PHP</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="terminal">terminal</span>
+</div>
+<span class="font-label font-bold text-sm">Laravel</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="deployed_code">deployed_code</span>
+</div>
+<span class="font-label font-bold text-sm">React</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="nodejs">network_node</span>
+</div>
+<span class="font-label font-bold text-sm">Node.js</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="view_in_ar">view_in_ar</span>
+</div>
+<span class="font-label font-bold text-sm">Three.js</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="database">database</span>
+</div>
+<span class="font-label font-bold text-sm">MySQL</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="storage">storage</span>
+</div>
+<span class="font-label font-bold text-sm">PostgreSQL</span>
+</div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center gap-4 hover:border-primary/50 transition-all group">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="hub">hub</span>
+</div>
+<span class="font-label font-bold text-sm">Git</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects -->
+<section class="py-24 px-6 lg:px-20 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="space-y-4">
+<h2 class="text-4xl md:text-5xl font-headline font-bold">Featured Projects</h2>
+<p class="text-on-surface-variant font-body">Crafting digital solutions with precision</p>
+</div>
+<div class="flex gap-2 p-1 bg-surface-container-high rounded-xl">
+<button class="px-6 py-2 rounded-lg font-label text-sm font-bold bg-primary text-on-primary-container">All</button>
+<button class="px-6 py-2 rounded-lg font-label text-sm font-bold text-on-surface-variant hover:text-white transition-colors">Web Dev</button>
+<button class="px-6 py-2 rounded-lg font-label text-sm font-bold text-on-surface-variant hover:text-white transition-colors">UI/UX</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project Card 1 -->
+<div class="glass-card rounded-3xl overflow-hidden group">
+<div class="relative h-64 overflow-hidden">
+<img alt="E-commerce project preview" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Screenshot of a premium dark-themed e-commerce web application with neon glowing highlights and glassmorphic card layouts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUTCo3HNKj6hMgVD2J5wzT6gMq-ryuFV597-E7tTDK9uxW-Ly_SP6EVflYinuH0oMduEmZv6G-Y6VmAgu9PCyVyv-cMc30A1rJH8ioDgaKbkOiQToK_W-i9eTwmLHbHHjySclzhvQ1K6mo8YPJQz16StuLS4v5tkdbwOiFyDYNnTU_p1_Bewg1D3B63Qj25eHYUUD46ALj5KKk08PMjLaqy5uFovtHdY4FKGdd-JR-N2d0ISKtRaqwBMkP10TIMASbWNGa1Ozlet0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+</div>
+<div class="p-8 space-y-4">
+<div class="flex gap-2">
+<span class="text-[10px] font-label font-bold uppercase tracking-widest bg-primary/20 text-primary px-3 py-1 rounded-full">Laravel</span>
+<span class="text-[10px] font-label font-bold uppercase tracking-widest bg-secondary/20 text-secondary px-3 py-1 rounded-full">React</span>
+</div>
+<h3 class="text-2xl font-headline font-bold">Nova Commerce Platform</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">A high-performance headless commerce engine with real-time inventory tracking and 3D product previews.</p>
+<a class="inline-flex items-center gap-2 text-primary font-label font-bold hover:gap-4 transition-all" href="#">
+                            View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="glass-card rounded-3xl overflow-hidden group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Analytics dashboard project" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Modern data visualization dashboard with dark navy background, fluorescent blue bar charts, and sleek minimalist typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCE0Jo42EhU_MRUfV55jLZdV1Hu0L1IxsLJwu01Xpb6xReG6fOB0d0bdaKYJg9b0djnD9M2xe1y-pKJw6I5i2dZqiKxqyLtvHQMoF3x7GWsBQx-619GzpNcAkMSySKhIjqzayH_MV97otcCUV9VKaQxzOqQOXkoUP2VYQ3Izm57w8lZzGVABffI_BZpjTNti9x77Gl5akZH73yy_BLVmOtq3HTSJ1yAUYZVSGlaHvgg68mJLFmpcG6kxqQtgRPkpXTw0otIGkD-pyw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+</div>
+<div class="p-8 space-y-4">
+<div class="flex gap-2">
+<span class="text-[10px] font-label font-bold uppercase tracking-widest bg-primary/20 text-primary px-3 py-1 rounded-full">Three.js</span>
+<span class="text-[10px] font-label font-bold uppercase tracking-widest bg-secondary/20 text-secondary px-3 py-1 rounded-full">Node.js</span>
+</div>
+<h3 class="text-2xl font-headline font-bold">Vortex Data Viz</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Interactive 3D geospatial data visualization tool for analyzing global logistics and shipping routes.</p>
+<a class="inline-flex items-center gap-2 text-primary font-label font-bold hover:gap-4 transition-all" href="#">
+                            View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="glass-card rounded-3xl overflow-hidden group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Fintech app project" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Mobile app interface for a futuristic digital bank featuring iridescent card designs and a blurred crystal-glass header" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqRupVJVlvGy4fEEw8CF-eM7GYPRp8C39cfie8oU0x05d5VSoiiuBknnGR9mVifDrF4QJHVYw1dOnW2fWj_e4e41sGaPryMhikIdLYBD0Ikv67-bYXDjx_QVPgqPBiCh_HQBpwaOR4fwnRk0eiaN3AhpKBMYAZ1OS4vdmOulIZXR_Qx-XWOQWwtzO1dQ-PmMpbk6ax9TxCWhE6Do-rkSQy3vToKa2P5L3pLMJdIOQpzBOMfyRh-nCF2WR5KJWF-Msq8W-43L3eNHA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+</div>
+<div class="p-8 space-y-4">
+<div class="flex gap-2">
+<span class="text-[10px] font-label font-bold uppercase tracking-widest bg-primary/20 text-primary px-3 py-1 rounded-full">UI/UX</span>
+<span class="text-[10px] font-label font-bold uppercase tracking-widest bg-secondary/20 text-secondary px-3 py-1 rounded-full">React Native</span>
+</div>
+<h3 class="text-2xl font-headline font-bold">Lumina Banking App</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Next-generation fintech experience focusing on accessible micro-investments and biometric security.</p>
+<a class="inline-flex items-center gap-2 text-primary font-label font-bold hover:gap-4 transition-all" href="#">
+                            View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<!-- Contact Section -->
+<section class="py-24 px-6 lg:px-20 bg-surface-container-low" id="contact">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div class="space-y-12">
+<div class="space-y-4">
+<h2 class="text-4xl md:text-5xl font-headline font-bold">Get In Touch</h2>
+<p class="text-on-surface-variant font-body text-lg">Let's build something amazing together. Reach out for collaborations or just to say hi.</p>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-6 group">
+<div class="w-14 h-14 glass-card rounded-2xl flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<div>
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Email Me</p>
+<p class="text-lg font-headline font-bold">hello@ibnusetiawan.dev</p>
+</div>
+</div>
+<div class="flex items-center gap-6 group">
+<div class="w-14 h-14 glass-card rounded-2xl flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<p class="text-xs font-label uppercase tracking-widest text-on-surface-variant">Location</p>
+<p class="text-lg font-headline font-bold">Indonesia (WIB)</p>
+</div>
+</div>
+</div>
+</div>
+<div class="glass-card p-10 rounded-3xl border border-outline-variant/30">
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="font-label text-sm font-bold ml-1">Name</label>
+<input class="w-full bg-surface-container-high border-outline-variant/30 rounded-xl px-6 py-4 focus:ring-2 focus:ring-primary/50 focus:border-primary text-on-surface transition-all" placeholder="Your Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-sm font-bold ml-1">Email</label>
+<input class="w-full bg-surface-container-high border-outline-variant/30 rounded-xl px-6 py-4 focus:ring-2 focus:ring-primary/50 focus:border-primary text-on-surface transition-all" placeholder="Your Email" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-sm font-bold ml-1">Message</label>
+<textarea class="w-full bg-surface-container-high border-outline-variant/30 rounded-xl px-6 py-4 focus:ring-2 focus:ring-primary/50 focus:border-primary text-on-surface transition-all" placeholder="How can I help you?" rows="4"></textarea>
+</div>
+<button class="w-full bg-gradient-to-r from-primary to-secondary py-5 rounded-xl font-label font-bold text-on-surface hover:scale-[1.02] active:scale-95 transition-all shadow-lg hover:shadow-primary/20">
+                            Send Message
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-slate-800/50 bg-slate-950 dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto px-6 gap-6">
+<p class="font-['Inter'] text-sm tracking-wide text-slate-500">
+                © 2024 Kinetic Nebula. Engineered for the future.
+            </p>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-purple-400 transition-colors font-['Inter'] text-sm tracking-wide" href="#">LinkedIn</a>
+<a class="text-slate-500 hover:text-purple-400 transition-colors font-['Inter'] text-sm tracking-wide" href="#">GitHub</a>
+<a class="text-slate-500 hover:text-purple-400 transition-colors font-['Inter'] text-sm tracking-wide" href="#">Instagram</a>
+</div>
+</div>
+</footer>
+</body></html>

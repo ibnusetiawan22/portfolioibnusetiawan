@@ -1,0 +1,17 @@
+
+> dev
+> next dev
+
+  ▲ Next.js 14.2.30
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 3.2s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.1s (319 modules)
+ GET / 200 in 4415ms
+ ✓ Compiled in 311ms (262 modules)
+odules)
+ GET / 404 in 481ms
+ ✓ Compiled in 236ms (262 modules)
+[?25h

@@ -1,0 +1,25 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#08101C"/>
+  <rect x="42" y="42" width="1116" height="816" rx="40" fill="url(#bg)" stroke="rgba(233,102,255,0.32)" stroke-width="2"/>
+  <rect x="86" y="96" width="1028" height="640" rx="34" fill="rgba(255,255,255,0.04)"/>
+  <rect x="124" y="138" width="340" height="46" rx="23" fill="#81ECFF" fill-opacity="0.84"/>
+  <rect x="124" y="214" width="948" height="420" rx="26" fill="#0D1628" stroke="rgba(167,170,186,0.15)"/>
+  <rect x="164" y="256" width="256" height="332" rx="24" fill="rgba(129,236,255,0.08)" stroke="rgba(129,236,255,0.2)"/>
+  <rect x="464" y="256" width="568" height="74" rx="22" fill="#E966FF" fill-opacity="0.88"/>
+  <rect x="464" y="360" width="488" height="24" rx="12" fill="#E8EAFB" fill-opacity="0.85"/>
+  <rect x="464" y="408" width="430" height="24" rx="12" fill="#E8EAFB" fill-opacity="0.48"/>
+  <rect x="464" y="456" width="510" height="24" rx="12" fill="#E8EAFB" fill-opacity="0.48"/>
+  <rect x="464" y="504" width="372" height="24" rx="12" fill="#E8EAFB" fill-opacity="0.48"/>
+  <circle cx="250" cy="344" r="58" fill="#81ECFF" fill-opacity="0.18"/>
+  <rect x="194" y="436" width="116" height="16" rx="8" fill="#81ECFF" fill-opacity="0.7"/>
+  <rect x="176" y="472" width="152" height="16" rx="8" fill="#A7AABA" fill-opacity="0.55"/>
+  <rect x="176" y="508" width="152" height="16" rx="8" fill="#A7AABA" fill-opacity="0.55"/>
+  <rect x="88" y="768" width="300" height="28" rx="14" fill="#81ECFF" fill-opacity="0.82"/>
+  <rect x="88" y="812" width="420" height="18" rx="9" fill="#A7AABA" fill-opacity="0.58"/>
+  <defs>
+    <linearGradient id="bg" x1="96" y1="72" x2="1096" y2="828" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1930"/>
+      <stop offset="1" stop-color="#24112B"/>
+    </linearGradient>
+  </defs>
+</svg>
